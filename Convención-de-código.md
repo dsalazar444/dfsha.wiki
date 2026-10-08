@@ -1,4 +1,8 @@
-<html><head></head><body><h1>Convenciones de código en Go</h1><h2>Nombres</h2>
+<html>
+<head></head>
+<body>
+<h1>Convenciones de código en Go</h1><h2>Nombres</h2>
+
 Elemento | Convención | Ejemplo
 -- | -- | --
 Variables | camelCase | userName, filePath
